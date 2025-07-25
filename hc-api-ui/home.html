@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Welcome Home</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <h1>Welcome to the Task Manager App</h1>
+  <p id="welcomeMsg"></p>
+  <script>
+    const email = localStorage.getItem("email");
+    document.getElementById("welcomeMsg").innerText = `Logged in as: ${email}`;
+  </script>
+</body>
+</html>

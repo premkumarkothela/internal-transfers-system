@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  text-align: center;
+  background-color: #f4f6f9;
+}
+
+input {
+  padding: 8px;
+  margin: 10px;
+  width: 300px;
+}
+
+button {
+  padding: 8px 16px;
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+#responseMsg {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+}
+
+h2 {
+  margin-top: 50px;
+  font-size: 24px;
+}
+
+
+#responseMsg {
+  color: red;
+}

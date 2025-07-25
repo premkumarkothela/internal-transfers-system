@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Verify OTP</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+  <script src="./js/verifyOtp.js" defer></script>
+</head>
+<body>
+  <h2>OTP Verification</h2>
+
+  <!-- Message from query param (like: "OTP sent to your email") -->
+  <div id="otpInfo" style="margin-bottom: 10px; color: green;"></div>
+
+  <!--  Email being verified -->
+  <div>Email: <span id="emailDisplay"></span></div>
+
+  <form id="otpForm" style="margin-top: 10px;">
+    <input type="text" name="otp" placeholder="Enter OTP" required />
+    <button type="submit">Verify</button>
+  </form>
+
+  <!--  Show errors here -->
+  <div id="responseMsg" style="margin-top: 10px;"></div>
+</body>
+</html>
